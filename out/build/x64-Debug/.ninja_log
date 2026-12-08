@@ -1,0 +1,27 @@
+# ninja log v7
+45	1695	8181145339783930	CMakeFiles/firstgameproject.dir/map.cpp.obj	59481104f6aaddb4
+54	2058	8174804890759847	CMakeFiles/firstgameproject.dir/player.cpp.obj	86cd7bf232eca65f
+54	2610	8177683284587511	CMakeFiles/firstgameproject.dir/main.cpp.obj	2b3e5d32135b73cb
+1699	1945	8181145356319534	firstgameproject.exe	3238c2b5f843f26
+115	3026	8178467250872709	CMakeFiles/firstgameproject.dir/monster.cpp.obj	f5fe6b681bb3c5bb
+28	806	8174930215716547	CMakeFiles/firstgameproject.dir/chars.cpp.obj	4a7b6078288a9a76
+4	19	8173123274229096	clean	4657a475079c8ec1
+166	2778	8184449106332724	CMakeFiles/firstgameproject.dir/ui.cpp.obj	6502e3605df68dec
+151	2787	8184449106187218	CMakeFiles/firstgameproject.dir/monster.cpp.obj	f5fe6b681bb3c5bb
+121	2849	8184449105876385	CMakeFiles/firstgameproject.dir/player.cpp.obj	86cd7bf232eca65f
+102	2854	8184449105691143	CMakeFiles/firstgameproject.dir/main.cpp.obj	2b3e5d32135b73cb
+136	2923	8184449106031874	CMakeFiles/firstgameproject.dir/map.cpp.obj	59481104f6aaddb4
+11	1566	8184451544441271	CMakeFiles/firstgameproject.dir/player.cpp.obj	86cd7bf232eca65f
+1569	1945	8184451560018723	firstgameproject.exe	2a6ff3b9969eaa02
+36	1692	8184452046968446	CMakeFiles/firstgameproject.dir/ui.cpp.obj	6502e3605df68dec
+1694	1997	8184452063549002	firstgameproject.exe	2a6ff3b9969eaa02
+11	1704	8184454245414189	CMakeFiles/firstgameproject.dir/main.cpp.obj	2b3e5d32135b73cb
+1707	2020	8184454262363670	firstgameproject.exe	2a6ff3b9969eaa02
+11	1726	8184456013240064	CMakeFiles/firstgameproject.dir/main.cpp.obj	2b3e5d32135b73cb
+1729	2052	8184456030417202	firstgameproject.exe	2a6ff3b9969eaa02
+38	1779	8184456190656163	CMakeFiles/firstgameproject.dir/main.cpp.obj	2b3e5d32135b73cb
+1782	2090	8184456208098989	firstgameproject.exe	2a6ff3b9969eaa02
+34	1738	8184457598903061	CMakeFiles/firstgameproject.dir/main.cpp.obj	2b3e5d32135b73cb
+1740	2117	8184457615960439	firstgameproject.exe	2a6ff3b9969eaa02
+42	1795	8184457744566857	CMakeFiles/firstgameproject.dir/main.cpp.obj	2b3e5d32135b73cb
+1798	2151	8184457762121493	firstgameproject.exe	2a6ff3b9969eaa02
