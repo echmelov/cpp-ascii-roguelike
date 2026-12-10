@@ -37,7 +37,7 @@ bool Player::spendGold(int amount)  {
 		return false;
 	}
 	else {
-		gold =- amount;
+		gold = gold - amount;
 		return true;
 	}
 	
